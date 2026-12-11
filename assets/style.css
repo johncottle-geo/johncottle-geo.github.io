@@ -290,3 +290,6 @@ td, th { border: 1px solid var(--line); padding: 8px 12px; text-align: left; ver
 .pubfilter small{display:block;margin-top:6px;color:var(--muted)}
 @media(max-width:860px){.band-in,.recent{grid-template-columns:minmax(0,1fr)}}
 .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Announce links that open in a new tab to assistive technology without changing visible text or the publication search */
+a[target="_blank"]::after{content:" (opens in new tab)";position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
